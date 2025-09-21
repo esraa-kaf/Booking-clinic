@@ -21,3 +21,8 @@ app.listen(process.env.PORT,()=>{
     console.log(`Server started on ${process.env.PORT}`);
     
 })
+
+//PORT=3000
+//DB='mongodb://localhost:27017/booking'
+
+//JWT_SECRET=mySuperSecretKey
